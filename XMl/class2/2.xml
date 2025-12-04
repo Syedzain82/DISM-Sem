@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="style.xsl" type="text/xsl"?>
+
+<company>
+    <employe class='1'>
+        <id>1</id>
+        <name>Ali</name>
+        <salary>2000$</salary>
+        <department>Softaware Enginier</department>
+    </employe>
+
+     <employe id='2'>
+        <id>2</id>
+        <name>Haider</name>
+        <salary>3200$</salary>
+        <department>Mechnical Enginier</department>
+    </employe>
+
+     <employe id='3'>
+        <id>3</id>
+        <name>Ali</name>
+        <salary>4000$</salary>
+        <department>Cyber Expert</department>
+    </employe>
+
+     <employe id='4'>
+        <id>4</id>
+        <name>Rayyan</name>
+        <salary>2500$</salary>
+        <department>Digital Marketer</department>
+    </employe>
+
+     <employe id='5'>
+        <id>5</id>
+        <name>Abdullah</name>
+        <salary>1600$</salary>
+        <department>IT Expert</department>
+    </employe>
+</company>

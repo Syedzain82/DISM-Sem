@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #result{
+            height: 200px;
+            width: 200px;
+            border: 2px solid black;
+            margin-top: 30px;
+        }
+
+        #btn{
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="txt" placeholder="Backgroundcolor" required>
+    <input type="text" id="txt2" placeholder="BorderRadious" required>
+    <input type="text" id="txt3" placeholder="Padding" required>
+    <input type="text" id="txt4" placeholder="Box shadow" required>
+    <input type="text" id="txt5" placeholder="Color" required>
+    <input type="text" id="txt6" placeholder="Font-Family" required>
+
+    <div id="result">
+
+        
+
+    </div>
+
+    <button id="btn">Click</button>
+
+
+    <script>
+        let txt = document.getElementById("txt")
+        let txt2 = document.getElementById("txt2")
+        let txt3 = document.getElementById("txt3")
+        let txt4 = document.getElementById("txt4")
+        let txt5 = document.getElementById("txt5")
+        let txt6 = document.getElementById("txt6")
+        let result = document.getElementById("result")
+        let btn = document.getElementById("btn")
+        
+
+        console.log(txt)
+        console.log(txt2)
+        console.log(txt3)
+        console.log(txt4)
+        console.log(txt5)
+        console.log(txt6)
+
+        btn.addEventListener("click", () => {
+            result.style.backgroundColor = txt.value;
+            result.style.borderRadius = txt2.value;
+            result.style.padding = txt3.value;
+            result.style.color= txt4.value;
+            result.style.boxShadow = txt5.value;
+            result.style.fontFamily = txt6.value;
+
+            
+        })
+
+    </script>
+</body>
+</html>

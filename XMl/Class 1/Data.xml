@@ -1,0 +1,69 @@
+<school>
+    <class>
+
+    <student>
+        <id>1</id>
+        <name>Kabeer</name>
+        <age>18</age>
+    </student>
+
+    <student>
+        <id>2</id>
+        <name>Hamza</name>
+        <age>19</age>
+    </student>
+
+    <student>
+        <id>3</id>
+        <name>Ali</name>
+        <age>20</age>
+    </student>
+
+    <student>
+        <id>4</id>
+        <name>Rayyan</name>
+        <age>17</age>
+    </student>
+
+    <student>
+        <id>5</id>
+        <name>Konain</name>
+        <age>22</age>
+    </student>
+
+</class>
+
+<class>
+
+    <student>
+        <id>6</id>
+        <name>Zain</name>
+        <age>34</age>
+    </student>
+
+    <student>
+        <id>7</id>
+        <name>Kohli</name>
+        <age>40</age>
+    </student>
+
+    <student>
+        <id>8</id>
+        <name>Babar</name>
+        <age>20</age>
+    </student>
+
+    <student>
+        <id>9</id>
+        <name>Amir</name>
+        <age>17</age>
+    </student>
+
+    <student>
+        <id>10</id>
+        <name>Hasnain</name>
+        <age>54</age>
+    </student>
+
+</class>
+</school>

@@ -1,0 +1,28 @@
+{
+    "flowershop": {
+        "flower":{
+            "name": "Tullip",
+            "price": "12$"
+        },
+
+         "flower2":{
+            "name": "Rose",
+            "price": "42$"
+        },
+
+         "flower3":{
+            "name": "Jasmine",
+            "price": "17$"
+        },
+
+         "flower4":{
+            "name": "lily",
+            "price": "17$"
+        },
+
+         "flower5":{
+            "name": "Sunflower",
+            "price": "82$"
+        }
+    }
+}

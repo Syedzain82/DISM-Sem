@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn1">Addition</button>
+    <button id="btn2">Subtraction</button>
+    <button id="btn3">Multiplication</button>
+    <button id="btn4">Division</button>
+
+
+    <hr>
+
+
+    <div id="output">
+
+    </div>
+
+
+
+    <script>
+        let prompt1 = parseFloat(prompt("Enter Value one"));
+        let prompt2 = parseFloat(prompt("Enter Value Two"));
+
+        let btn1 = document.getElementById("btn1");
+        let btn2 = document.getElementById("btn2");
+        let btn3 = document.getElementById("btn3");
+        let btn4 = document.getElementById("btn4");
+
+
+        let result =document.getElementById("output");
+
+        btn1.addEventListener("click", add);
+        btn2.addEventListener("click", sub);
+        btn3.addEventListener("click", mul);
+        btn4.addEventListener("click", div);
+
+
+
+        function add(){
+            let result =  prompt1 + prompt2
+            result.innerText = result
+            console.log("Result of Addition is :" + result)
+        };
+
+        function sub(){
+            let result = prompt1 - prompt2
+            result.innerText = result
+            console.log("Result of Subtraction is :" + result)
+        };
+
+        function mul(){
+            let result = prompt1 * prompt2
+            result.innerText = result
+            console.log("Result of Multiplication is :" + result)
+        };
+
+        function div(){
+            let result = prompt1 / prompt2
+            result.innerText = result
+            console.log("Result of Division is :" +  result)
+        };
+        
+    </script>
+</body>
+</html>

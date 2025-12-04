@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+
+    <script>
+        let result = fetch('Data.json').then(
+            //javascript object json()
+            data => data.json()
+
+        ).then(
+            data2 => {
+                console.log(data2);
+                console.log(data2.persons.person1.Name);
+                console.log(data2.persons.person1.Age);
+                console.log(data2.persons.person1.Proffesion);
+                console.log(data2.persons.person1.hobbies.hobby1);
+                console.log(data2.persons.person1.hobbies.hobby2);
+                console.log(data2.persons.person1.hobbies.hobby3);
+
+                 console.log(data2.persons.person2.Name);
+                console.log(data2.persons.person2.Age);
+                console.log(data2.persons.person2.Proffesion);
+                console.log(data2.persons.person2.hobbies.hobby1);
+                console.log(data2.persons.person2.hobbies.hobby2);
+                console.log(data2.persons.person2.hobbies.hobby3);
+            }
+        )
+
+       
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Prolog -->
+ <!-- Root -->
+  <!-- Child -->
+   <!-- Hirearchy -->
+
+<persons>
+    <person>
+        <id>1</id>
+        <name>Ahmed</name>
+        <age>23</age>
+        <email>ahmed@gmail.com</email>
+    </person>
+
+    <person>
+        <id>2</id>
+        <name>Ali</name>
+        <age>33</age>
+        <email>ali@gmail.com</email>
+    </person>
+
+    <person>
+        <id>3</id>
+        <name>saad</name>
+        <age>20</age>
+        <email>saad@gmail.com</email>
+    </person>
+</persons>

@@ -1,0 +1,14 @@
+{
+    "person1": {
+        "name": "Ali",
+        "age": 22,
+        "proffesion": "Engineer"
+    },
+
+    
+    "person2": {
+        "name": "Ali",
+        "age": 22,
+        "proffesion": "Engineer"
+    }
+}

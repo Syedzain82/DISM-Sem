@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="style.xsl" type="text/xsl"?>
+<employees xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="./employee.xsd">
+
+<employee>
+    <name>Jhon</name>
+    <age>30</age>
+    <department>Sales</department>
+</employee>
+<employee>
+    <name>Mary</name>
+    <age>30</age>
+    <department>Engineering</department>
+</employee>
+</employees>

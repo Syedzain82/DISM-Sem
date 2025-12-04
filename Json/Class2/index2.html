@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+        let result = fetch('https://jsonplaceholder.typicode.com/todos/').then(
+            data => data.json()
+        ).then(
+            data2 => {
+                
+                console.log(data2)
+                for (let i = 0; i < 199; i++){
+                    console.log(data2[i].userId)
+                console.log(data2[i].id)
+                console.log(data2[i].title)
+                console.log(data2[i].completed)
+
+                }
+                
+
+                
+            }
+        )
+    </script>
+</body>
+</html>

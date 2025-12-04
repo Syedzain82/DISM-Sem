@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="style.xsl" type="text/css"?>
+
+<students>
+     <student>
+        <id>1</id>
+        <name>Kabeer</name>
+        <age>18</age>
+    </student>
+
+    <student>
+        <id>2</id>
+        <name>Hamza</name>
+        <age>19</age>
+    </student>
+
+    <student>
+        <id>3</id>
+        <name>Ali</name>
+        <age>20</age>
+    </student>
+</students>

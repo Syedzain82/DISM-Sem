@@ -1,0 +1,24 @@
+{
+    "persons":{
+        "person1": {
+            "Name": "Saad",
+            "Age": 22,
+            "Proffesion": "Engineer",
+            "hobbies":{
+                "hobby1": "cricket",
+                "hobby2": "Reading",
+                "hobby3": "Writting"
+            }
+        },
+        "person2": {
+            "Name": "Ali",
+            "Age": 32,
+            "Proffesion": "Unemployed",
+            "hobbies":{
+                "hobby1": "Sleeping",
+                "hobby2": "Eating",
+                "hobby3": "playing"
+            }
+        }
+    }
+}

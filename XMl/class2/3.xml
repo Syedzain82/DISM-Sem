@@ -1,0 +1,11 @@
+<library>
+    <book genre='fiction'>
+        <title>Harry Potter</title>
+        <author>J.K Rowling</author>
+    </book>
+
+    <book genre='fiction'>
+        <title>Dune</title>
+        <author>Frank Herbert</author>
+    </book>
+</library>

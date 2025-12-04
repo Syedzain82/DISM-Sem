@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<library>
+    <Book>
+        <title>48 Laws of power</title>
+        <author>Robert Grenee</author>
+        <price>20$</price>
+    </Book>
+
+    <Book>
+        <title>Atomic Habits</title>
+        <author></author>
+        <price>15$</price>
+    </Book>
+</library>

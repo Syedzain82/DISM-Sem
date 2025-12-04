@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persondata>
+    <person xmlns:a ="http://example.com/person1">
+        <a:name>Jhon</a:name>
+        <a:age>18</a:age>
+    </person>
+
+    <person xmlns:a ="http://example.com/person2">
+        <a:name>Konain</a:name>
+        <a:age>17</a:age>
+    </person>
+
+    <person xmlns:a ="http://example.com/person3">
+        <a:name>Rafay</a:name>
+        <a:age>19</a:age>
+    </person>
+</persondata>
