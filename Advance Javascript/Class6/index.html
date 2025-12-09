@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <style>
+        body {
+            background: rgb(51, 51, 51);
+        }
+
+        h2 {
+            color: rgb(6, 209, 216);
+            margin-top: 20px;
+        }
+
+        .card {
+            height: 200px;
+            width: 350px;
+            margin-top: 200px;
+             border-radius: 10px;
+            background-color: rgb(26, 25, 25);
+             box-shadow: rgb(6, 209, 216) 0px 10px 36px 0px, rgb(6, 209, 216) 0px 0px 0px 1px;
+        }
+
+        .card-body{
+            
+            border-radius: 20px;
+            color: rgb(6, 209, 216);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container text-center">
+        <div class="cards col-12 col-lg-12 p-5 d-flex justify-content-center">
+            <div class="card">
+                <h2>Digital Clock</h2>
+                <div class="card-body">
+                    <div id="output">
+
+                </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script>
+
+
+        function clock() {
+            let output = document.getElementById("output")
+            let now = new Date();
+
+            let hour = now.getHours()
+            let min = now.getMinutes()
+            let sec = now.getSeconds()
+            let microSec = now.getMilliseconds()
+
+            let time = `${hour} : ${min} : ${sec} : ${microSec}`
+            // console.log(time)
+
+            output.innerHTML = `<h1>${time}</h1> `
+
+        }
+
+        setInterval(
+            (
+
+            ) => {
+                clock()
+            }, 1
+        )
+    </script>
+</body>
+
+</html>

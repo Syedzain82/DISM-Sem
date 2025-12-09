@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        class Person{
+            //method - behavior
+
+            sleep(){
+                console.log("Sleeping.....")
+            }
+
+            play(){
+                console.log("playing.....")
+            }
+
+            eat(){
+                console.log("Eating.....")
+            }
+
+            //properties - parameter
+
+            constructor(name,age,weight){
+                this.name= name;
+                this.age=age;
+                this.weight=weight;
+            }
+        }
+
+        console.log(Person)
+
+        //create object using new keywords
+        let ahmed = new Person("Ahemd",32,"65kg")
+
+        console.log(ahmed)
+        
+        console.log(ahmed.name)
+        console.log(ahmed.age)
+        console.log(ahmed.weight)
+        console.log(ahmed.sleep())
+        console.log(ahmed.play())
+        console.log(ahmed.eat())
+    </script>
+</body>
+</html>
