@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        class User{
+            constructor(name,email){
+                this.name= name
+                this.email= email
+            }
+
+            viewData(){
+                console.log("User Is viewing you data.....")
+            }
+        }
+
+        let zain = new User ("Syed Zain Ali", "syedzainu8898@gmail.com")
+        console.log(zain)
+        console.log(zain.name)
+        console.log(zain.email)
+        zain.viewData()
+        try{
+            zain.editData()
+        } catch(error){
+            console.log(error)
+        }
+
+        class Admin extends User{
+            editData(){
+                console.log("Admin is Editing the Data.....")
+            }
+        }
+
+        
+        
+
+        let admin = new Admin ("ADMIN","Admin@gmail.com")
+        console.log(admin)
+        console.log(admin.name)
+        console.log(admin.email)
+        
+
+    
+        
+    </script>
+</body>
+</html>

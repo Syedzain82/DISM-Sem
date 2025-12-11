@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+        class Person{
+            eat (){
+                console.log("Eating......")
+            }
+
+            sleep (){
+                console.log("Sleeping....")
+
+
+            }
+
+
+            constructor(name,age){
+                this.name=name;
+                this.age=age;
+            }
+        }
+
+        let ali = new Person("Ali", 22)
+
+        console.log(ali)
+        console.log(ali.name)
+        console.log(ali.age)
+
+        ali.eat()
+        ali.sleep()
+
+        let maaz = new Person("Maaz", 30)
+        console.log(maaz)
+        console.log(maaz.name)
+        console.log(maaz.age)
+
+        maaz.eat()
+        maaz.sleep()
+
+    </script>
+</body>
+</html>

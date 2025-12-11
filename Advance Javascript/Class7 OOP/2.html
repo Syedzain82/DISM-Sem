@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+         class Person{
+            eat (){
+                console.log("Eating......")
+            }
+
+            sleep (){
+                console.log("Sleeping....")
+
+
+            }
+
+            work(){
+                console.log("Working......")
+            }
+
+
+            constructor(name,age){
+                this.name=name;
+                this.age=age;
+            }
+        }
+        //inherit = extends
+        class Engineer extends Person{
+            constructor(name,age,specialization){
+                // parent  constructor ko call krta 
+                super(name,age,specialization)
+                this.specialization=specialization
+                
+            }
+            work(){
+                
+                console.log("Builder is constructing")
+            }
+
+        }
+        let saad = new Engineer ("Saad",32, "Software Engineer")
+        console.log(saad)
+        console.log(saad.name)
+        console.log(saad.age)
+        console.log(saad.specialization)
+        saad.work()
+
+
+    </script>
+</body>
+</html>

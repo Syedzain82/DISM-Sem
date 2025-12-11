@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+        class Person {
+            constructor(name){
+                console.log("Enter Parent constructor")
+                
+                this.name=name
+            }
+
+            eat(){
+                console.log("Eating.....")
+            }
+
+        }
+
+        class Engineer extends Person{
+            constructor(name,branch){
+                console.log("Enter CHild constructor")
+
+
+                super(name)
+
+                this.branch=branch 
+                console.log("Exit Child constructor"
+                )
+            }
+
+            work(){
+                console.log("Coding and building software")
+            }
+        }
+
+        let zain = new Engineer("Syed Zain Ali","Softaware Engineering")
+        console.log(zain)
+    </script>
+</body>
+</html>
