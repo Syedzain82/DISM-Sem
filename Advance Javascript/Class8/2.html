@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+        // creating a promise
+
+        let promise = new Promise( (resolve, reject)=>{
+            let a = 1 + 1
+
+            // promise remain pending untill resolved or rejected
+
+            if(a == 2){
+                resolve("Success")
+
+            }
+            else{
+                reject("Failed")
+            }
+        })
+
+        console.log(promise)
+    </script>
+</body>
+</html>

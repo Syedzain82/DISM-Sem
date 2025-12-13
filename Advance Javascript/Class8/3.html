@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+    <script>
+
+        //creting a promise
+
+        const mypromise = new Promise(
+            (reslove, reject) => {
+                //Simulate an asynchronous opperationn (e.g., fetching data)
+
+                setTimeout(
+                    () => {
+                        const success = false
+
+                        if (success) {
+                            reslove("Data Fetched successfully")// Resoolve the promise with a value
+
+
+                        } else {
+                            reject("Error: Failed a fetch Data") // Reject the promise with an error
+                        }
+                    },2000 // Simulate a 2 sec delay
+                )
+            }
+        )
+
+
+        //consuming the promise
+        mypromise
+            .then(
+                (message) => {
+                    //this block runs if the promise is fullfilled
+                    console.log(message)
+
+                }
+            )
+
+            .catch(
+                (error) => {
+                    //this block runs if the promise is rejected
+                    console.log(error)
+                }
+            )
+
+            .finally(
+                () => {
+                    //This block always runs, regardless of fullfillment or rejection
+                    console.log("Promise operation completed")
+                }
+            )
+
+
+
+    </script>
+</body>
+
+</html>
